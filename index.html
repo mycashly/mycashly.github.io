@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MyCashly — havolalar</title>
+<meta name="description" content="Hisob aniq — foyda aniq. Do'konlar uchun kassa, ombor va hisob — bitta ilovada. 3 kun bepul.">
+<meta name="theme-color" content="#0F172A">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MyCashly — havolalar">
+<meta property="og:description" content="Hisob aniq — foyda aniq. Internet o'chsa ham, kassa ishlaydi. 3 kun bepul.">
+<meta property="og:image" content="https://mycashly.github.io/og.png">
+<meta property="og:url" content="https://mycashly.github.io/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 116 120'%3E%3Crect width='116' height='120' rx='24' fill='%230F172A'/%3E%3Cg transform='translate(10 10)'%3E%3Cpath d='M84 12 H41 A29 29 0 0 0 12 41 V59 A29 29 0 0 0 41 88 H84' fill='none' stroke='%23A3E635' stroke-width='24' stroke-linecap='round'/%3E%3Crect x='33' y='54' width='13' height='15' rx='3' fill='%23fff'/%3E%3Crect x='50' y='43' width='13' height='26' rx='3' fill='%23fff'/%3E%3Crect x='67' y='30' width='13' height='39' rx='3' fill='%23A3E635'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Meta Pixel: MyCashly Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+(function(){
+  function id(p){return p+'-'+((window.crypto&&crypto.randomUUID)?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2,10));}
+  window.mcTrack=function(name,params){var e=id(name.toLowerCase());fbq('track',name,params||{},{eventID:e});return e;};
+  window.mcEventId=id;
+  fbq('init','1767590354352006');
+  mcTrack('PageView');
+  mcTrack('ViewContent',{content_name:'link'});
+})();
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1767590354352006&ev=PageView&noscript=1"></noscript>
+
+<style>
+  :root{
+    --navy:#0F172A; --navy-2:#16213A; --lime:#A3E635; --lime-soft:#ECFCCB;
+    --white:#FFFFFF; --grey:#CBD5E1; --grey-2:#64748B; --line:rgba(203,213,225,.22);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--navy);-webkit-text-size-adjust:100%}
+  body{font-family:Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--white);background:var(--navy);min-height:100vh;min-height:100dvh;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:420px;margin:0 auto;padding:40px 20px calc(40px + env(safe-area-inset-bottom))}
+  header{text-align:center;margin-bottom:28px}
+  .logo{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px}
+  .logo svg{width:46px;height:48px;flex:none}
+  .logo span{font-size:28px;letter-spacing:-.4px;color:var(--white)}
+  .logo b{font-weight:800}
+  .logo i{font-style:normal;font-weight:600}
+  h1{font-size:20px;font-weight:800;line-height:1.3;margin-bottom:6px}
+  .sub{font-size:14px;font-weight:500;color:var(--grey);line-height:1.45}
+  nav{display:flex;flex-direction:column;gap:12px}
+  .btn{display:flex;align-items:center;gap:14px;width:100%;min-height:58px;padding:14px 18px;border-radius:var(--radius);
+    border:1px solid var(--line);background:transparent;color:var(--white);font:600 15px/1.3 Montserrat,system-ui,sans-serif;
+    text-decoration:none;text-align:left;cursor:pointer;transition:transform .12s ease,background-color .15s ease,border-color .15s ease;-webkit-tap-highlight-color:transparent}
+  .btn:hover{background:var(--navy-2);border-color:rgba(203,213,225,.4)}
+  .btn:active{transform:scale(.98)}
+  .btn:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+  .btn svg{width:22px;height:22px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .btn .t{flex:1}
+  .btn small{display:block;font-weight:500;font-size:12.5px;color:var(--grey);margin-top:2px}
+  .btn.primary{background:var(--lime);border-color:var(--lime);color:var(--navy);font-weight:800;font-size:16px;min-height:64px;box-shadow:0 8px 24px rgba(163,230,53,.18)}
+  .btn.primary small{color:#3F6212;font-weight:600}
+  .btn.primary:hover{background:#B5EE52}
+  .btn .go{width:18px;height:18px;opacity:.6}
+  .btn.primary .go{opacity:1}
+
+  /* Lead form */
+  .form{display:none;margin-top:-2px;padding:18px;border:1px solid var(--line);border-radius:var(--radius);background:var(--navy-2)}
+  .form.open{display:block;animation:in .2s ease}
+  @keyframes in{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+  .form h2{font-size:16px;font-weight:800;margin-bottom:4px}
+  .form p.hint{font-size:13px;color:var(--grey);margin-bottom:14px;line-height:1.4}
+  .field{margin-bottom:12px}
+  .field label,.field legend{display:block;font-size:13px;font-weight:600;color:var(--grey);margin-bottom:6px}
+  .field input,.field select{width:100%;height:48px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--navy);
+    color:var(--white);font:500 16px Montserrat,system-ui,sans-serif;appearance:none;-webkit-appearance:none}
+  .field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23CBD5E1' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
+  .field input:focus,.field select:focus{outline:none;border-color:var(--lime)}
+  .field input::placeholder{color:var(--grey-2)}
+  fieldset.field{border:0}
+  .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .seg input{position:absolute;opacity:0;pointer-events:none}
+  .seg label{display:flex;align-items:center;justify-content:center;height:46px;margin:0;border-radius:12px;border:1px solid var(--line);
+    color:var(--white);font-weight:700;font-size:15px;cursor:pointer}
+  .seg input:checked+label{background:var(--lime);border-color:var(--lime);color:var(--navy)}
+  .seg input:focus-visible+label{outline:2px solid var(--lime);outline-offset:2px}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  .submit{width:100%;height:52px;margin-top:4px;border:0;border-radius:12px;background:var(--lime);color:var(--navy);font:800 16px Montserrat,system-ui,sans-serif;cursor:pointer}
+  .submit[disabled]{opacity:.6;cursor:wait}
+  .msg{font-size:13px;margin-top:10px;line-height:1.4;color:#FCA5A5;min-height:1em}
+  .done{display:none;text-align:center;padding:8px 4px}
+  .done .ok{width:52px;height:52px;border-radius:50%;background:var(--lime);display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+  .done .ok svg{width:26px;height:26px;stroke:var(--navy);fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+  .done h2{margin-bottom:6px}
+  .done p{font-size:14px;color:var(--grey);line-height:1.45}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo" aria-label="MyCashly">
+      <svg viewBox="0 0 116 120" aria-hidden="true"><g transform="translate(10 10)"><path d="M84 12 H41 A29 29 0 0 0 12 41 V59 A29 29 0 0 0 41 88 H84" fill="none" stroke="#A3E635" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><rect x="33" y="54" width="13" height="15" rx="3" fill="#FFFFFF"/><rect x="50" y="43" width="13" height="26" rx="3" fill="#FFFFFF"/><rect x="67" y="30" width="13" height="39" rx="3" fill="#A3E635"/></g></svg>
+      <span><i>My</i><b>Cashly</b></span>
+    </div>
+    <h1>Hisob aniq — foyda aniq.</h1>
+    <p class="sub">Internet o'chsa ham, kassa ishlaydi.</p>
+  </header>
+
+  <nav>
+    <a class="btn primary" data-utm href="https://mycashly.uz/register" data-event="trial">
+      <span class="t">3 kun bepul sinab ko'ring<small>Karta kerak emas</small></span>
+      <svg class="go" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    </a>
+
+    <button class="btn" type="button" id="openForm" aria-expanded="false" aria-controls="leadForm">
+      <svg viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg>
+      <span class="t">Ariza qoldiring<small>O'zimiz qo'ng'iroq qilamiz</small></span>
+    </button>
+
+    <section class="form" id="leadForm" aria-label="Ariza">
+      <form id="lead" novalidate>
+        <h2>Ariza qoldiring</h2>
+        <p class="hint">Ma'lumotlaringizni qoldiring, tez orada qo'ng'iroq qilamiz.</p>
+        <div class="field">
+          <label for="f-name">Ismingiz</label>
+          <input id="f-name" name="name" autocomplete="name" required maxlength="80" placeholder="Masalan: Aziz">
+        </div>
+        <div class="field">
+          <label for="f-phone">Telefon raqamingiz</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" value="+998 ">
+        </div>
+        <div class="field">
+          <label for="f-city">Shahar</label>
+          <input id="f-city" name="city" autocomplete="address-level2" required maxlength="60" placeholder="Masalan: Farg'ona">
+        </div>
+        <div class="field">
+          <label for="f-biz">Do'kon turi</label>
+          <input id="f-biz" name="business_type" required maxlength="60" placeholder="Masalan: kiyim, oziq-ovqat, telefon aksessuarlari">
+        </div>
+        <fieldset class="field">
+          <legend>Nechta do'koningiz bor?</legend>
+          <div class="seg">
+            <input type="radio" id="s1" name="shops_count" value="1" required><label for="s1">1</label>
+            <input type="radio" id="s2" name="shops_count" value="2–3"><label for="s2">2–3</label>
+            <input type="radio" id="s3" name="shops_count" value="4+"><label for="s3">4+</label>
+          </div>
+        </fieldset>
+        <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <button class="submit" type="submit">Yuborish</button>
+        <p class="msg" id="msg" role="alert"></p>
+      </form>
+      <div class="done" id="done">
+        <div class="ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h2>Rahmat! Tez orada qo'ng'iroq qilamiz.</h2>
+        <p>Shoshilinch bo'lsa: <a href="tel:+998907107100" style="color:#A3E635;font-weight:700;text-decoration:none">+998 90 710 71 00</a></p>
+      </div>
+    </section>
+
+    <a class="btn" href="https://t.me/mycashly_support_bot" target="_blank" rel="noopener" data-contact="telegram">
+      <svg viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+      <span class="t">Telegram orqali savol bering</span>
+    </a>
+
+    <a class="btn" href="tel:+998907107100" data-contact="telefon">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="t">Qo'ng'iroq qiling<small>+998 90 710 71 00</small></span>
+    </a>
+
+    <a class="btn" data-utm href="https://mycashly.uz/">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+      <span class="t">Saytimiz: imkoniyatlar va narxlar<small>mycashly.uz</small></span>
+    </a>
+
+    <a class="btn" href="https://t.me/mycashly" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+      <span class="t">Telegram kanalimiz</span>
+    </a>
+
+    <a class="btn" href="https://instagram.com/mycashly.uz" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg>
+      <span class="t">Instagram</span>
+    </a>
+
+    <a class="btn" href="https://youtube.com/@MyCashlyUz" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+      <span class="t">YouTube</span>
+    </a>
+  </nav>
+
+</div>
+
+<script>
+(function(){
+  var LEADS = "https://script.google.com/macros/s/AKfycbyX8E5a0fA8bwp84y2cJTG6SgWL1VVxHg7Kwrcg7wd2ff688KTiulWAG88pLtg2jTc3/exec";
+  var KEYS = ["utm_source","utm_medium","utm_campaign"];
+
+  // UTM: read from this URL (e.g. ?utm_source=instagram&utm_medium=bio) and remember it
+  var qs = new URLSearchParams(location.search), utm = {};
+  try { utm = JSON.parse(localStorage.getItem("mc_utm") || "{}"); } catch(e){}
+  var fresh = {}; KEYS.forEach(function(k){ if (qs.get(k)) fresh[k] = qs.get(k); });
+  if (Object.keys(fresh).length) { utm = fresh; try { localStorage.setItem("mc_utm", JSON.stringify(utm)); } catch(e){} }
+  if (!utm.utm_source) utm = { utm_source: "link", utm_medium: "direct" };
+
+  // Pass UTM to the site links
+  document.querySelectorAll("a[data-utm]").forEach(function(a){
+    var u = new URL(a.href);
+    KEYS.forEach(function(k){ if (utm[k]) u.searchParams.set(k, utm[k]); });
+    a.href = u.toString();
+  });
+
+  // Contact = real tap on Telegram support bot or phone
+  document.querySelectorAll("a[data-contact]").forEach(function(a){
+    a.addEventListener("click", function(){ mcTrack("Contact", { content_name: a.getAttribute("data-contact") }); });
+  });
+
+  // Form open/close
+  var openBtn = document.getElementById("openForm"), box = document.getElementById("leadForm");
+  openBtn.addEventListener("click", function(){
+    var open = box.classList.toggle("open");
+    openBtn.setAttribute("aria-expanded", open);
+    if (open) setTimeout(function(){ document.getElementById("f-name").focus({preventScroll:true}); box.scrollIntoView({behavior:"smooth", block:"start"}); }, 50);
+  });
+
+  // Submit
+  var form = document.getElementById("lead"), msg = document.getElementById("msg"), btn = form.querySelector(".submit");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    msg.textContent = "";
+    var f = new FormData(form);
+    var data = {
+      name: (f.get("name")||"").trim(),
+      phone: (f.get("phone")||"").trim(),
+      city: (f.get("city")||"").trim(),
+      business_type: f.get("business_type") || "",
+      shops_count: f.get("shops_count") || "",
+      website: f.get("website") || ""
+    };
+    var digits = data.phone.replace(/\D/g, "");
+    if (!data.name) return fail("Ismingizni yozing.", "f-name");
+    if (digits.length < 12) return fail("Telefon raqamini to'liq yozing: +998 XX XXX XX XX", "f-phone");
+    if (!data.city) return fail("Shaharni yozing.", "f-city");
+    if (!data.business_type) return fail("Do'kon turini yozing.", "f-biz");
+    if (!data.shops_count) return fail("Nechta do'koningiz borligini tanlang.", "s1");
+
+    var eventId = mcEventId("lead");
+    var payload = Object.assign({}, data, utm, { page: "/link", event_id: eventId });
+    btn.disabled = true; btn.textContent = "Yuborilmoqda…";
+
+    fetch(LEADS, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) })
+      .then(function(r){ return r.json(); })
+      .then(function(res){
+        if (!res || res.ok !== true) throw new Error(res && res.error);
+        // Lead only after the sheet confirmed. No name or phone goes to Meta.
+        fbq("track", "Lead", { content_name: "ariza", city: data.city, business_type: data.business_type, shops_count: data.shops_count }, { eventID: eventId });
+        form.style.display = "none";
+        document.getElementById("done").style.display = "block";
+      })
+      .catch(function(){
+        btn.disabled = false; btn.textContent = "Yuborish";
+        msg.textContent = "Xatolik yuz berdi. Qaytadan urinib ko'ring yoki +998 90 710 71 00 raqamiga qo'ng'iroq qiling.";
+      });
+  });
+
+  function fail(text, id){ msg.textContent = text; var el = document.getElementById(id); if (el) el.focus(); }
+})();
+</script>
+</body>
+</html>
