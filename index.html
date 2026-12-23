@@ -226,6 +226,9 @@
     if (open) setTimeout(function(){ document.getElementById("f-name").focus({preventScroll:true}); box.scrollIntoView({behavior:"smooth", block:"start"}); }, 50);
   });
 
+  // Ad visitors (utm_medium=paid): open the form right away
+  if (utm.utm_medium === "paid") openBtn.click();
+
   // Submit
   var form = document.getElementById("lead"), msg = document.getElementById("msg"), btn = form.querySelector(".submit");
   form.addEventListener("submit", function(e){
